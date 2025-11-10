@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: Producer-Apache-Kafka
+  kafka:
+    bootstrap-servers: localhost:9092
+server:
+  port: 9093
